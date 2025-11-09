@@ -1,0 +1,6 @@
+@openUTILS_HostAddress = http://localhost:5261
+
+GET {{openUTILS_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
